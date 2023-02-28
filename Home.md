@@ -6,4 +6,4 @@
 
 ## Troubleshooting
 
-- Visit this wiki page for common errors and solutions
+- Visit the [Troubleshooting page](https://github.com/powerhome/playbook-apple/wiki/Troubleshooting) for common errors and solutions
