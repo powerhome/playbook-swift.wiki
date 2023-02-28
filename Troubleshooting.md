@@ -1,12 +1,12 @@
 # Common Errors and Solutions
 
-## Error: Package dependencies will not resolve
+## Package dependencies will not resolve
 
 **Solution:**
 - In the left-hand sidebar, right click `Package Dependencies` -> `Resolve Package Versions`
 <br />![Resolve_Package_Deps](https://user-images.githubusercontent.com/47684670/221899934-14fede24-7f99-4d8e-9759-27a9177e210a.png)
 
-## Error: Build refuses to build
+## Build refuses to build
 
 **Solution**
 1. Navigate to the settings: `Xcode` -> `Settings`
