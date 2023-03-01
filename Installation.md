@@ -1,5 +1,3 @@
-# Installation
-
 ## Swift Package Manager
 
 1. In Xcode, select `File` -> `Add Packages`
