@@ -1,6 +1,7 @@
 In addition to the default linting rules, Playbook Swift enforces a indentation width of 2 spaces.
 
 * [SwiftLint](https://github.com/realm/SwiftLint), within the `.swiftlint.yml` file, enforces the `indentation_width: 2` rule
+  * View all enforced rules via `swiftlint rules` in your Terminal
 * [SwiftFormat](https://github.com/nicklockwood/SwiftFormat), within the `.swiftformat` file, only allows the `indent` rule and sets it to `--indent 2`
   * To run SwiftFormat manually, use the plugin:
     * Right click `playbook-apple` (to be renamed `playbook-swift`) in the Project Navigator
@@ -16,4 +17,4 @@ These rules will also be enforced before you commit via [pre-commit](https://pre
 
 
 * pre-commit will check for several rules and auto-corrects any violations. You will have to commit again if it finds an error. In the example below, one file did not have proper indentation which SwiftFormat detected and corrected:
-<br /><br />![SwiftFormatFailure](https://user-images.githubusercontent.com/47684670/224756255-7fce2e5b-8c0f-4be5-ad16-ab3f7cda6cc9.png)
+<br /><br />![SwiftFormatFailure](https://user-images.githubusercontent.com/47684670/224757989-1793b173-7701-4a04-8706-c9f1ebe3f7f0.png)
