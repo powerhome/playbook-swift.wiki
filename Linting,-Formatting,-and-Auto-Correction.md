@@ -9,7 +9,7 @@ In addition to the default linting rules, Playbook Swift enforces a indentation 
     * Click Run
 <br />![Run](https://user-images.githubusercontent.com/47684670/224754429-22ea21b6-5069-42cc-9bf6-a555c4c227d9.png)
 
-These rules will also be enforce before you commit via [pre-commit](https://pre-commit.com/).
+These rules will also be enforced before you commit via [pre-commit](https://pre-commit.com/).
 
 * After installing pre-commit via `brew install pre-commit && pre-commit install`, the first time you try to commit, it will take some time to install the hooks:
 <br /><br />![pre-commit First Time](https://user-images.githubusercontent.com/47684670/224755482-cf02278b-70bc-4367-a681-ffa73d7b5e9f.png)
