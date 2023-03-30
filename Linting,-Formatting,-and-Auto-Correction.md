@@ -4,9 +4,9 @@ In addition to the default linting rules, Playbook Swift enforces a indentation 
   * View all enforced rules via `swiftlint rules` in your Terminal
 * [SwiftFormat](https://github.com/nicklockwood/SwiftFormat), within the `.swiftformat` file, only allows the `indent` rule and sets it to `--indent 2`
   * To run SwiftFormat manually, use the plugin:
-    * Right click `playbook-apple` (to be renamed `playbook-swift`) in the Project Navigator
+    * Right click `PlaybookSwift` in the Project Navigator
     * Click SwiftFormatPlugin
-<br />![SwiftFormatPlugin](https://user-images.githubusercontent.com/47684670/224753590-60fb42e5-b539-4316-a7b2-eb5047c1e626.png)
+<br />![SwiftFormatPlugin](https://user-images.githubusercontent.com/47684670/228915613-f53b6bc0-e5c9-4e50-9b8a-74f5803da285.png)
     * Click Run
 <br />![Run](https://user-images.githubusercontent.com/47684670/224754429-22ea21b6-5069-42cc-9bf6-a555c4c227d9.png)
 
