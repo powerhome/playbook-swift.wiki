@@ -2,7 +2,8 @@
 
 1. In Xcode, select `File` -> `Add Packages`
 2. In the popup, search for `git@github.com:powerhome/PlaybookSwift.git` and click `Add Package`
-![Package](https://user-images.githubusercontent.com/47684670/222211369-635ef150-706c-4ab2-93c8-df97ba5cd0db.png)
+<br /><br />![Package](https://user-images.githubusercontent.com/47684670/228916745-2d99f409-ac08-41de-81db-3bb931aff5ab.png)
+
 3. After Playbook and its associated Package Dependencies finishing installing, in the left-hand sidebar, right click `Package Dependencies` -> `Resolve Package Versions`
 
 # Using Playbook Swift
