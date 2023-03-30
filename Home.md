@@ -1,8 +1,8 @@
-# Welcome to the Playbook Apple wiki!
+# Welcome to the Playbook Swift wiki!
 
 ## Installation
 
-- Visit the [Installation page](https://github.com/powerhome/playbook-apple/wiki/Installation)
+- Visit the [Installation page](https://github.com/powerhome/PlaybookSwift/wiki/Installation)
 
 ## Release Process
 
@@ -10,4 +10,4 @@
 
 ## Troubleshooting
 
-- Visit the [Troubleshooting page](https://github.com/powerhome/playbook-apple/wiki/Troubleshooting) for common errors and solutions
+- Visit the [Troubleshooting page](https://github.com/powerhome/PlaybookSwift/wiki/Troubleshooting) for common errors and solutions
