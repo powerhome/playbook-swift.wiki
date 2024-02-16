@@ -1,5 +1,3 @@
-# Contributing to the Playbook Swift Design System Project
-
 ## Introduction
 
 As part of our ongoing efforts to maintain consistency and ensure proper attribution across the Playbook Swift Design System, we have introduced a standard file header for all files within the repository. This document outlines the steps and guidelines for adding new files to the project, ensuring that each file adheres to our header attribution standard.
