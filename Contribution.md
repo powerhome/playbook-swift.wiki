@@ -38,22 +38,6 @@ When you add a new file to the project, follow these steps to ensure consistency
 
 6. **Submit a Pull Request**: Finally, submit a pull request to the main repository. Your pull request should include a description of the changes and any other relevant information for the reviewers.
 
-## Template for Standard Header
-
-To simplify the process, consider creating a snippet in your IDE or text editor with the standard header. This way, you can easily insert the header into any new file you create. Here's the template for easy copy-pasting:
-
-```swift
-//
-//  Playbook Swift Design System
-//
-//  Copyright © 2024 Power Home Remodeling Group
-//  This software is distributed under the ISC License
-//
-//  [YourFileName].swift
-```
-
-Remember to replace `[YourFileName].swift` with the actual file name each time you use this template.
-
 ## Conclusion
 
 By following these guidelines, you help maintain the consistency and integrity of the Playbook Swift Design System project. If you have any questions or need further assistance, please reach out to the project maintainers. Thank you for your contributions and commitment to quality and consistency.
